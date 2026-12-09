@@ -1,0 +1,52 @@
+{
+  "skill": "web-art-direction",
+  "version": "0.1.0",
+  "repository": "https://github.com/Smartball17/web-art-direction",
+  "academy_project": "https://academy.manus.im/projects/01a1b1d2-9e07-79c9-9470-4d75fe11ddc5",
+  "visibility": "public (proposed; not published)",
+  "license": "MIT (proposed; exact copyright notices in LICENSE)",
+  "skill_package": "dist/web-art-direction-v0.1.0.skill",
+  "skill_package_sha256": "5992d3056233084694c49a401f7a3f86d4439e466f25269f606c9696e05b7978",
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "c0497197219bdbb1b2bd94090f6f47bc976993e2da5b4bfae8671520234084d5",
+      "size_bytes": 404
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "8fb6599a2447e276bfa66abf6d895dba8e6753cd27c279e6f510cdec4fbea882",
+      "size_bytes": 1093
+    },
+    {
+      "path": "PROVENANCE.md",
+      "sha256": "26ee8aa02fdf1be6bd327e1eb5917a7ee3bd5dfe027e61d2525c3c8d1e4902df",
+      "size_bytes": 513
+    },
+    {
+      "path": "README.md",
+      "sha256": "d0104593c8edd28be4bf6256123e2b967d2b0688ebd758c5d37d08b56fcbddb0",
+      "size_bytes": 1417
+    },
+    {
+      "path": "TEST-REPORT.md",
+      "sha256": "ab0fe90f94af7421dc853a17bda41afb5d4a82f6342d42ef0fd2f612030fde13",
+      "size_bytes": 1035
+    },
+    {
+      "path": "dist/web-art-direction-v0.1.0.skill",
+      "sha256": "5992d3056233084694c49a401f7a3f86d4439e466f25269f606c9696e05b7978",
+      "size_bytes": 3199
+    },
+    {
+      "path": "skill/LICENSE",
+      "sha256": "8fb6599a2447e276bfa66abf6d895dba8e6753cd27c279e6f510cdec4fbea882",
+      "size_bytes": 1093
+    },
+    {
+      "path": "skill/SKILL.md",
+      "sha256": "979a4aa6c6f002eba27638b3c9c063c87f0c492819f6a8fd22391ba69b474901",
+      "size_bytes": 5167
+    }
+  ]
+}
